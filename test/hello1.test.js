@@ -1,5 +1,7 @@
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
 const { hello1 } = require("../src/hello1");
 
 test("test hello1()", () => {
-	expect(hello1()).toBe("hello");
+	assert.equal(hello1(), "hello");
 });

@@ -30,7 +30,7 @@
 		"require": "./src/hello1.js"
 	},
 	"scripts": {
-		"test": "jest",
+		"test": "node --test",
 		"format": "oxfmt",
 		"check": "oxfmt && oxlint --fix",
 		"example:hello1_cjs": "node examples/hello1.js",
@@ -40,7 +40,6 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"jest": "^30.5.2"
 	},
 	"engines": {
 		"node": ">=18.x",
